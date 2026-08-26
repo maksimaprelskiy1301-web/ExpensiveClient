@@ -1,0 +1,7 @@
+.gradle/
+build/
+.gradle/
+out/
+run/
+*.class
+local.properties
